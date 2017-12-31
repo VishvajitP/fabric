@@ -4,6 +4,7 @@ CLI entrypoint & parser configuration.
 Builds on top of Invoke's core functionality for same.
 """
 
+import utils.session
 import getpass
 
 from invoke import Argument, Collection, Program
